@@ -2,8 +2,6 @@
 
 ![Muse Panel](banner.png)
 
-**سازنده: علی جهانشاهلو | Created by Ali Jahanshahlou**
-
 ## فارسی
 مرکز فرماندهی Muse برای مدیریت نیروی کار هوش مصنوعی، ایجنت‌ها، وظیفه‌ها، تأییدها، دانش، مصرف و اتوماسیون تیم فسقلی و چهره‌نامه است. کد کامل پروژه در muse-panel.zip قرار دارد.
 
@@ -23,3 +21,5 @@ Muse Panel is a command center for managing AI agents, tasks, approvals, knowled
 - Status, blocker, deadline and proof for every task
 - Shared skill and experience library with team rules
 - Short reports: done, key finding, decision needed and next step
+
+<sub>Ali Jahanshahlou</sub>
